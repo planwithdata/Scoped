@@ -1,8 +1,34 @@
-# 🌍 Scoped - Sustainability Analysis Platform
+# Scoped
+
+**Click anywhere on a map and get a sustainability score for that place, with the reasons.**
+
+![Painted neighbourhood with one vivid circle](assets/cover.jpg)
+
+## Why it exists
+
+Checking whether a place is good to build, invest or live in means visiting many separate sources.
+
+## How it works
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/step-1.jpg" alt=""><br><b>1. Click</b><br>Choose any place on the map.</td>
+    <td width="50%" valign="top"><img src="assets/step-2.jpg" alt=""><br><b>2. Gather</b><br>Live public data on air, climate, services and transport.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/step-3.jpg" alt=""><br><b>3. Score</b><br>Weighed against published research standards.</td>
+    <td width="50%" valign="top"><img src="assets/step-4.jpg" alt=""><br><b>4. Understand</b><br>Every part of the score is explained.</td>
+  </tr>
+</table>
+
+## What it changes
+
+A first screening of any location in one click. **[Launch the app](https://planwithdata.github.io/Scoped/)**
+
+---
 
 A comprehensive web application that analyzes sustainability metrics for any location worldwide. Click anywhere on the map to get instant insights into environmental health, social infrastructure, and economic sustainability.
 
-![Scoped Demo](https://img.shields.io/badge/Status-Live-brightgreen) ![License](https://img.shields.io/badge/License-MIT-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
 
 ## ✨ Features
 
@@ -32,12 +58,12 @@ A comprehensive web application that analyzes sustainability metrics for any loc
 1. Fork this repository
 2. Go to Settings → Pages
 3. Select "Deploy from branch" → "main" → "/ (root)"
-4. Your app will be live at `https://[username].github.io/Scoped/`
+4. Your app will be live at `https://planwithdata.github.io/Scoped/`
 
 ### Option 2: Local Development
 ```bash
 # Clone the repository
-git clone https://github.com/[username]/Scoped.git
+git clone https://github.com/planwithdata/Scoped.git
 cd Scoped
 
 # Serve locally (recommended to avoid CORS issues)
@@ -205,10 +231,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/[username]/Scoped/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/[username]/Scoped/discussions)
-- **Documentation**: [Wiki](https://github.com/[username]/Scoped/wiki)
+- **Issues**: [GitHub Issues](https://github.com/planwithdata/Scoped/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/planwithdata/Scoped/discussions)
+- **Documentation**: [Wiki](https://github.com/planwithdata/Scoped/wiki)
 
 ---
 
 **Made with 🌍 for a more sustainable future**
+---
+
+Pictures are AI-generated illustrations. More work, with tools you can try yourself: [planwithdata.github.io](https://planwithdata.github.io)
